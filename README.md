@@ -88,3 +88,7 @@ python -m src.plot_figures
 发送端采用滚降系数 $\alpha = 0.35$ 的根升余弦（RRC）脉冲成形，接收端级联匹配滤波后在最佳抽样时刻（$t = 0$）满足奈奎斯特无码间串扰（ISI）条件，“眼睛”清晰张开。
 
 ![Constellation and Eye Diagram](figures/fig4_constellation_and_eyediagram.png)
+
+## ----------
+
+- Powered by Gemini 4 Neon
